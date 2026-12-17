@@ -1,0 +1,660 @@
+{
+  "snapshot": "2026-12-17",
+  "articles": [
+    {
+      "title": "From Lab to Code #08 — Exploring Control Systems, Physics Simulation, and Arduino",
+      "url": "https://dev.to/ertugrulmutlu/from-lab-to-code-08-exploring-control-systems-physics-simulation-and-arduino-12mk",
+      "date": "2026-12-17",
+      "series": "from-lab-to-code",
+      "language": "English",
+      "project": "from-lab-to-code",
+      "coderlegion_url": "https://coderlegion.com/38805/from-lab-to-code-08-exploring-control-systems-physics-simulation-and-arduino"
+    },
+    {
+      "title": "From Lab to Code #07 — Building an Interactive Network Simulation Playground",
+      "url": "https://dev.to/ertugrulmutlu/from-lab-to-code-07-building-an-interactive-network-simulation-playground-2h31",
+      "date": "2026-11-30",
+      "series": "from-lab-to-code",
+      "language": "English",
+      "project": "from-lab-to-code",
+      "coderlegion_url": "https://coderlegion.com/36753/from-lab-to-code-07-building-an-interactive-network-simulation-playground"
+    },
+    {
+      "title": "PromptLedger v0.8 — From local regression gates to an extensible plugin ecosystem",
+      "url": "https://dev.to/ertugrulmutlu/promptledger-v08-from-local-regression-gates-to-an-extensible-plugin-ecosystem-1b6c",
+      "date": "2026-11-28",
+      "series": "Promptledger",
+      "language": "English",
+      "project": "promptledger"
+    },
+    {
+      "title": "Introducing PromptLedger — An Open-Source, Local-First Prompt Engineering Ecosystem",
+      "url": "https://coderlegion.com/36446/introducing-promptledger-an-open-source-local-first-prompt-engineering-ecosystem",
+      "date": "2026-11-28",
+      "series": null,
+      "language": "English",
+      "project": "promptledger",
+      "platform": "CoderLegion"
+    },
+    {
+      "title": "From Lab to Code #6: Exploring Hardware Simulation with C++ and SystemC",
+      "url": "https://dev.to/ertugrulmutlu/from-lab-to-code-6-exploring-hardware-simulation-with-c-and-systemc-5b1h",
+      "date": "2026-11-24",
+      "series": "from-lab-to-code",
+      "language": "English",
+      "project": "from-lab-to-code",
+      "coderlegion_url": "https://coderlegion.com/35950/from-lab-to-code-6-exploring-hardware-simulation-with-c-and-systemc"
+    },
+    {
+      "title": "From Lab to Code #5: Exploring Real-Time Robot Control with Python",
+      "url": "https://dev.to/ertugrulmutlu/from-lab-to-code-5-exploring-real-time-robot-control-with-python-1j3c",
+      "date": "2026-11-20",
+      "series": "from-lab-to-code",
+      "language": "English",
+      "project": "from-lab-to-code",
+      "coderlegion_url": "https://coderlegion.com/35443/from-lab-to-code-5-exploring-real-time-robot-control-with-python"
+    },
+    {
+      "title": "From Lab to Code #4: Exploring Neural Network Efficiency with Python and PyTorch",
+      "url": "https://dev.to/ertugrulmutlu/from-lab-to-code-4-exploring-neural-network-efficiency-with-python-and-pytorch-1732",
+      "date": "2026-11-09",
+      "series": "from-lab-to-code",
+      "language": "English",
+      "project": "from-lab-to-code",
+      "coderlegion_url": "https://coderlegion.com/34137/from-lab-to-code-4-exploring-neural-network-efficiency-with-python-and-pytorch"
+    },
+    {
+      "title": "From Lab to Code #3: Building an Interactive Robot Cell with Python and Three.js",
+      "url": "https://dev.to/ertugrulmutlu/from-lab-to-code-3-building-an-interactive-robot-cell-with-python-and-threejs-2953",
+      "date": "2026-11-09",
+      "series": "from-lab-to-code",
+      "language": "English",
+      "project": "from-lab-to-code",
+      "coderlegion_url": "https://coderlegion.com/34136/from-lab-to-code-3-building-an-interactive-robot-cell-with-python-and-three-js"
+    },
+    {
+      "title": "From Lab to Code #2: Exploring Spatial Audio with Python and SciPy",
+      "url": "https://dev.to/ertugrulmutlu/from-lab-to-code-2-exploring-spatial-audio-with-python-and-scipy-3kcj",
+      "date": "2026-10-27",
+      "series": "from-lab-to-code",
+      "language": "English",
+      "project": "from-lab-to-code",
+      "coderlegion_url": "https://coderlegion.com/32674/from-lab-to-code-2-exploring-spatial-audio-with-python-and-scipy"
+    },
+    {
+      "title": "From Lab to Code #1: Exploring Classical Computer Vision with Python and OpenCV",
+      "url": "https://dev.to/ertugrulmutlu/from-lab-to-code-1-exploring-classical-computer-vision-with-python-and-opencv-3mcf",
+      "date": "2026-10-22",
+      "series": "from-lab-to-code",
+      "language": "English",
+      "project": "from-lab-to-code",
+      "coderlegion_url": "https://coderlegion.com/32074/from-lab-to-code-1-exploring-classical-computer-vision-with-python-and-opencv"
+    },
+    {
+      "title": "Behavioral Convergence Without Representational Convergence: Reproducing Training-History Dependence in Neural Networks",
+      "url": "https://dev.to/ertugrulmutlu/behavioral-convergence-without-representational-convergence-reproducing-training-history-45e6",
+      "date": "2026-09-30",
+      "series": null,
+      "language": "English",
+      "project": "hysteresis",
+      "coderlegion_url": "https://coderlegion.com/31245/behavioral-convergence-representational-convergence-reproducing-training-dependen"
+    },
+    {
+      "title": "What an Over-Engineered Parity Classifier Taught Me About Representation",
+      "url": "https://dev.to/ertugrulmutlu/what-an-over-engineered-parity-classifier-taught-me-about-representation-40c8",
+      "date": "2026-09-26",
+      "series": null,
+      "language": "English",
+      "project": "wavelets"
+    },
+    {
+      "title": "PromptLedger v0.7 — Turning prompt evaluation into local regression gates",
+      "url": "https://dev.to/ertugrulmutlu/promptledger-v07-turning-prompt-evaluation-into-local-regression-gates-4ano",
+      "date": "2026-07-13",
+      "series": "Promptledger",
+      "language": "English",
+      "project": "promptledger"
+    },
+    {
+      "title": "One Gradient Spike, Six Batches to NaN: Debugging a Deterministic Neural-Network Training Failure",
+      "url": "https://dev.to/ertugrulmutlu/one-gradient-spike-six-batches-to-nan-debugging-a-deterministic-neural-network-training-failure-4bdh",
+      "date": "2026-07-13",
+      "series": null,
+      "language": "English",
+      "project": null
+    },
+    {
+      "title": "OpenAnima v1 — Open-Source Desktop Overlay Engine for Windows",
+      "url": "https://dev.to/ertugrulmutlu/openanima-v1-open-source-desktop-overlay-engine-for-windows-3m9c",
+      "date": "2026-05-15",
+      "series": null,
+      "language": "English",
+      "project": "openanima"
+    },
+    {
+      "title": "PromptLedger v0.6 — Turning prompt history into a local workspace dashboard",
+      "url": "https://dev.to/ertugrulmutlu/promptledger-v06-turning-prompt-history-into-a-local-workspace-dashboard-3cen",
+      "date": "2026-05-04",
+      "series": "Promptledger",
+      "language": "English",
+      "project": "promptledger"
+    },
+    {
+      "title": "OpenAnima v0.2 Preview: Turning the Windows Desktop into a Living Canvas",
+      "url": "https://dev.to/ertugrulmutlu/openanima-v02-preview-turning-the-windows-desktop-into-a-living-canvas-11lh",
+      "date": "2026-05-01",
+      "series": null,
+      "language": "English",
+      "project": "openanima"
+    },
+    {
+      "title": "PromptLedger v0.4 — Faster prompt logging, lightweight markers, and better prompt organization",
+      "url": "https://dev.to/ertugrulmutlu/promptledger-v04-faster-prompt-logging-lightweight-markers-and-better-prompt-organization-2b2g",
+      "date": "2026-04-27",
+      "series": "Promptledger",
+      "language": "English",
+      "project": "promptledger"
+    },
+    {
+      "title": "PromptLedger v0.3 — Turning prompt history into a practical review workflow.",
+      "url": "https://dev.to/ertugrulmutlu/promptledger-v03-labels-status-and-better-diffs-1ong",
+      "date": "2026-03-28",
+      "series": "Promptledger",
+      "language": "English",
+      "project": "promptledger"
+    },
+    {
+      "title": "DataLens: A Read-Only Image Dataset Sanity Checker",
+      "url": "https://dev.to/ertugrulmutlu/datalens-a-read-only-image-dataset-sanity-checker-2do0",
+      "date": "2026-01-20",
+      "series": null,
+      "language": "English",
+      "project": "datalens"
+    },
+    {
+      "title": "PromptLedger v0.2 — Labels, Status, and Better Diffs",
+      "url": "https://dev.to/ertugrulmutlu/promptledger-v02-labels-status-and-better-diffs-137j",
+      "date": "2026-01-13",
+      "series": "Promptledger",
+      "language": "English",
+      "project": "promptledger"
+    },
+    {
+      "title": "Hysteresis in Neural Networks — Part 1",
+      "url": "https://dev.to/ertugrulmutlu/hysteresis-in-neural-networks-part-1-3c03",
+      "date": "2026-01-09",
+      "series": null,
+      "language": "English",
+      "project": "hysteresis"
+    },
+    {
+      "title": "Deterministic Decision Making in Non-Deterministic Environments: Why all my projects fight the same problem",
+      "url": "https://dev.to/ertugrulmutlu/deterministic-decision-making-in-non-deterministic-environments-why-all-my-projects-fight-the-same-c8p",
+      "date": "2026-01-04",
+      "series": null,
+      "language": "English",
+      "project": null
+    },
+    {
+      "title": "PromptLedger: Local-first prompt version control",
+      "url": "https://dev.to/ertugrulmutlu/promptledger-local-first-prompt-version-control-2pk0",
+      "date": "2026-01-03",
+      "series": "Promptledger",
+      "language": "English",
+      "project": "promptledger"
+    },
+    {
+      "title": "I Intentionally Built a Bad Decision System (So You Don’t Have To)",
+      "url": "https://dev.to/ertugrulmutlu/i-intentionally-built-a-bad-decision-system-so-you-dont-have-to-417j",
+      "date": "2025-12-19",
+      "series": null,
+      "language": "English",
+      "project": null
+    },
+    {
+      "title": "How Do You Actually Optimize Agents? It Depends on the Task",
+      "url": "https://dev.to/ertugrulmutlu/how-do-you-actually-optimize-agents-it-depends-on-the-task-2h0o",
+      "date": "2025-12-18",
+      "series": null,
+      "language": "English",
+      "project": null
+    },
+    {
+      "title": "My First Public ML Talk: Human-in-the-Loop Agent-in-the-Loop (Dec 16, DataTalks.Club)",
+      "url": "https://dev.to/ertugrulmutlu/my-first-public-ml-talk-human-in-the-loop-agent-in-the-loop-dec-16-datatalksclub-2lf1",
+      "date": "2025-11-19",
+      "series": null,
+      "language": "English",
+      "project": null
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 22",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-22-4ec0",
+      "date": "2025-09-09",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 21",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-21-g6a",
+      "date": "2025-09-08",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 20",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-20-1p9",
+      "date": "2025-09-07",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 19",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-19-3074",
+      "date": "2025-09-06",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 18",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-18-25m3",
+      "date": "2025-09-05",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 17",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-17-1984",
+      "date": "2025-09-04",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 16",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-16-5gg3",
+      "date": "2025-09-01",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 15",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-15-4hp5",
+      "date": "2025-08-31",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 14",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-14-24n4",
+      "date": "2025-08-30",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "Building an Edge AI Sound Classifier (Part 3): Pico Firmware & Live Demo",
+      "url": "https://dev.to/ertugrulmutlu/building-an-edge-ai-sound-classifier-part-3-pico-firmware-live-demo-571g",
+      "date": "2025-08-29",
+      "series": "Edge AI Sound Classification",
+      "language": "English",
+      "project": "sound-classifier"
+    },
+    {
+      "title": "Building an Edge AI Sound Classifier (Part 2): Feature Extraction & Training",
+      "url": "https://dev.to/ertugrulmutlu/building-an-edge-ai-sound-classifier-part-2-feature-extraction-training-4bli",
+      "date": "2025-08-29",
+      "series": "Edge AI Sound Classification",
+      "language": "English",
+      "project": "sound-classifier"
+    },
+    {
+      "title": "Building an Edge AI Sound Classifier (Part 1): Collecting and Preparing the Dataset",
+      "url": "https://dev.to/ertugrulmutlu/building-an-edge-ai-sound-classifier-part-1-collecting-and-preparing-the-dataset-moo",
+      "date": "2025-08-29",
+      "series": "Edge AI Sound Classification",
+      "language": "English",
+      "project": "sound-classifier"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 13",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-13-a6o",
+      "date": "2025-08-29",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "Part 3 — Real-Time Inference on Pico (Firmware Integration)",
+      "url": "https://dev.to/ertugrulmutlu/part-3-real-time-inference-on-pico-firmware-integration-3ga6",
+      "date": "2025-08-28",
+      "series": "Edge AI Trend Alarm",
+      "language": "English",
+      "project": "trend-alarm"
+    },
+    {
+      "title": "Part 2 — Training model on Raspberry Pi Pico for Edge AI Trend Alarm",
+      "url": "https://dev.to/ertugrulmutlu/part-2-training-model-on-raspberry-pi-pico-for-edge-ai-trend-alarm-9gf",
+      "date": "2025-08-28",
+      "series": "Edge AI Trend Alarm",
+      "language": "English",
+      "project": "trend-alarm"
+    },
+    {
+      "title": "Part 1 — Data Gathering on Raspberry Pi Pico for Edge AI Trend Alarm",
+      "url": "https://dev.to/ertugrulmutlu/part-1-data-gathering-on-raspberry-pi-pico-for-edge-ai-trend-alarm-1ca",
+      "date": "2025-08-28",
+      "series": "Edge AI Trend Alarm",
+      "language": "English",
+      "project": "trend-alarm"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 12",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-12-51mj",
+      "date": "2025-08-28",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 11",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-11-3el6",
+      "date": "2025-08-26",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 10",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-10-2oh7",
+      "date": "2025-08-25",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 9",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-9-1o4k",
+      "date": "2025-08-24",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 8",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-8-1ai3",
+      "date": "2025-08-23",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🖥️ Building a Mini SCADA Console on Raspberry Pi Pico (C++)",
+      "url": "https://dev.to/ertugrulmutlu/building-a-mini-scada-console-on-raspberry-pi-pico-c-50bg",
+      "date": "2025-08-22",
+      "series": null,
+      "language": "English",
+      "project": "mini-scada"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 7",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-7-45j0",
+      "date": "2025-08-22",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 6",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-6-4lh2",
+      "date": "2025-08-21",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "# 🎯 Face Landmarks Detection (OpenCV DNN + Facemark)",
+      "url": "https://dev.to/ertugrulmutlu/-face-landmarks-detection-opencv-dnn-facemark-440d",
+      "date": "2025-08-20",
+      "series": null,
+      "language": "English",
+      "project": "landmarks"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 5",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-5-ehb",
+      "date": "2025-08-20",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🐚 Tackling LeetCode Bash Problems – A Practical Guide",
+      "url": "https://dev.to/ertugrulmutlu/tackling-leetcode-bash-problems-a-practical-guide-6ob",
+      "date": "2025-08-19",
+      "series": null,
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 4",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-4-2ba2",
+      "date": "2025-08-19",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 3",
+      "url": "https://dev.to/ertugrulmutlu/-daily-leetcode-progress-day-3-1p2g",
+      "date": "2025-08-18",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 2",
+      "url": "https://dev.to/ertugrulmutlu/-daily-leetcode-progress-day-2-2i0e",
+      "date": "2025-08-16",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🎨 Real-time Image Color Palette Extractor — A Deep Dive into K-means, LAB, and ΔE2000",
+      "url": "https://dev.to/ertugrulmutlu/real-time-image-color-palette-extractor-a-deep-dive-into-k-means-lab-and-de2000-4eoi",
+      "date": "2025-08-15",
+      "series": null,
+      "language": "English",
+      "project": "palette"
+    },
+    {
+      "title": "🗓 Daily LeetCode Progress – Day 1",
+      "url": "https://dev.to/ertugrulmutlu/daily-leetcode-progress-day-1-3d0a",
+      "date": "2025-08-15",
+      "series": "Daily Leetcode Challenge",
+      "language": "English",
+      "project": "leetcode"
+    },
+    {
+      "title": "🎭 A CGAN Story: Three Attempts and an Incomplete Ending",
+      "url": "https://dev.to/ertugrulmutlu/a-cgan-story-three-attempts-and-an-incomplete-ending-2a1b",
+      "date": "2025-08-08",
+      "series": null,
+      "language": "English",
+      "project": "cgan"
+    },
+    {
+      "title": "🎭 Compressing Human Faces with VAE vs VQ-VAE — A Deep Dive into Autoencoder Design",
+      "url": "https://dev.to/ertugrulmutlu/compressing-human-faces-with-vae-vs-vq-vae-a-deep-dive-into-autoencoder-design-j59",
+      "date": "2025-08-05",
+      "series": null,
+      "language": "English",
+      "project": "vae"
+    },
+    {
+      "title": "🎮 (JumpNet) Part 2: From Pixels to Policy — Training JumpNet to Make the Right Move",
+      "url": "https://dev.to/ertugrulmutlu/jumpnet-part-2-from-pixels-to-policy-training-jumpnet-to-make-the-right-move-1eoi",
+      "date": "2025-08-04",
+      "series": null,
+      "language": "English",
+      "project": "jumpnet"
+    },
+    {
+      "title": "🧠 Building a Local PDF Summarizer with LLMs — In Under 24 Hours",
+      "url": "https://dev.to/ertugrulmutlu/building-a-local-pdf-summarizer-with-llms-in-under-24-hours-2ijn",
+      "date": "2025-08-04",
+      "series": null,
+      "language": "English",
+      "project": "pdf-summary"
+    },
+    {
+      "title": "🎮 (JumpNet) Part 3: Real-Time Inference — Watching JumpNet Come Alive",
+      "url": "https://dev.to/ertugrulmutlu/jumpnet-part-3-real-time-inference-watching-jumpnet-come-alive-21b2",
+      "date": "2025-08-04",
+      "series": null,
+      "language": "English",
+      "project": "jumpnet"
+    },
+    {
+      "title": "🎮 (JumpNet) Part 1: From Raw Gameplay to Labeled Intelligence — Building the Data Foundation for JumpNet",
+      "url": "https://dev.to/ertugrulmutlu/jumpnet-part-1-from-raw-gameplay-to-labeled-intelligence-building-the-data-foundation-for-2e2f",
+      "date": "2025-08-04",
+      "series": null,
+      "language": "English",
+      "project": "jumpnet"
+    },
+    {
+      "title": "Modular Snip Recorder: A Data Collection Tool for Behavior Cloning (2/2)",
+      "url": "https://dev.to/ertugrulmutlu/modular-snip-recorder-a-data-collection-tool-for-behavior-cloning-22-1lgl",
+      "date": "2025-08-02",
+      "series": "Modular Snip Recorder",
+      "language": "English",
+      "project": "dataset-viewer"
+    },
+    {
+      "title": "Modular Snip Recorder: A Data Collection Tool for Behavior Cloning (1/2)",
+      "url": "https://dev.to/ertugrulmutlu/modular-snip-recorder-a-data-collection-tool-for-behavior-cloning-12-5di8",
+      "date": "2025-08-02",
+      "series": "Modular Snip Recorder",
+      "language": "English",
+      "project": "dataset-viewer"
+    },
+    {
+      "title": "5 Regression Projects in Python (with Full Code)",
+      "url": "https://dev.to/ertugrulmutlu/real-time-regression-projects-in-python-with-full-code-p5g",
+      "date": "2025-07-24",
+      "series": null,
+      "language": "English",
+      "project": "regression"
+    },
+    {
+      "title": "How I Built a Simple Shell in C – A Beginner's Guide to System Programming (3/3)",
+      "url": "https://dev.to/ertugrulmutlu/how-i-built-a-simple-shell-in-c-a-beginners-guide-to-system-programming-33-eah",
+      "date": "2025-07-24",
+      "series": "Simple Shell in C",
+      "language": "English",
+      "project": "shell"
+    },
+    {
+      "title": "Using Wavelets and Clustering to Predict Odd or Even Numbers: An Overengineered Approach with Pretty (But Confusing) Plots",
+      "url": "https://dev.to/ertugrulmutlu/using-wavelets-and-clustering-to-predict-odd-or-even-numbers-an-overengineered-approach-with-3ld4",
+      "date": "2025-06-25",
+      "series": null,
+      "language": "English",
+      "project": "wavelets"
+    },
+    {
+      "title": "How I Built a Simple Shell in C – A Beginner's Guide to System Programming (2/3)",
+      "url": "https://dev.to/ertugrulmutlu/how-i-built-a-simple-shell-in-c-a-beginners-guide-to-system-programming-23-3m2i",
+      "date": "2025-02-18",
+      "series": "Simple Shell in C",
+      "language": "English",
+      "project": "shell"
+    },
+    {
+      "title": "How I Built a Simple Shell in C – A Beginner's Guide to System Programming (1/3)",
+      "url": "https://dev.to/ertugrulmutlu/how-i-built-a-simple-shell-in-c-a-beginners-guide-to-system-programming-13-238e",
+      "date": "2025-02-14",
+      "series": "Simple Shell in C",
+      "language": "English",
+      "project": "shell"
+    },
+    {
+      "title": "Text Generation with Artificial Intelligence: Generation of Target Sentences with Q-Learning Algorithm",
+      "url": "https://dev.to/ertugrulmutlu/text-generation-with-artificial-intelligence-generation-of-target-sentences-with-q-learning-algorithm-12m0",
+      "date": "2024-03-21",
+      "series": null,
+      "language": "English",
+      "project": "q-learning"
+    },
+    {
+      "title": "Yapay Zeka ile Metin Oluşturma: Q-Learning Algoritmasıyla Hedef Cümlelerin Üretilmesi",
+      "url": "https://dev.to/ertugrulmutlu/yapay-zeka-ile-metin-olusturma-q-learning-algoritmasiyla-hedef-cumlelerin-uretilmesi-lij",
+      "date": "2024-03-21",
+      "series": null,
+      "language": "Turkish",
+      "project": "q-learning"
+    },
+    {
+      "title": "Machine Learning Algorithms Comparison: KNN vs SVM vs Decision Tree",
+      "url": "https://dev.to/ertugrulmutlu/comparison-of-machine-learning-algorithms-2ag4",
+      "date": "2024-03-10",
+      "series": null,
+      "language": "English",
+      "project": "ml-comparison"
+    },
+    {
+      "title": "Makine Öğrenimi Algoritmaları Karşılaştırması: KNN vs SVM vs Karar Ağacı",
+      "url": "https://dev.to/ertugrulmutlu/makine-ogrenme-algoritmalarinin-karsilastirilmasi-4o0d",
+      "date": "2024-03-10",
+      "series": null,
+      "language": "Turkish",
+      "project": "ml-comparison"
+    }
+  ],
+  "series": [
+    {
+      "name": "from-lab-to-code",
+      "count": 8,
+      "url": "https://dev.to/ertugrulmutlu/series/45513"
+    },
+    {
+      "name": "Promptledger",
+      "count": 7,
+      "url": "https://dev.to/ertugrulmutlu/series/35047"
+    },
+    {
+      "name": "Edge AI Sound Classification",
+      "count": 3,
+      "url": "https://dev.to/ertugrulmutlu/series/33222"
+    },
+    {
+      "name": "Edge AI Trend Alarm",
+      "count": 3,
+      "url": "https://dev.to/ertugrulmutlu/series/33207"
+    },
+    {
+      "name": "Simple Shell in C",
+      "count": 3,
+      "url": "https://dev.to/ertugrulmutlu/series/33033"
+    },
+    {
+      "name": "Modular Snip Recorder",
+      "count": 2,
+      "url": "https://dev.to/ertugrulmutlu/series/33032"
+    },
+    {
+      "name": "Daily Leetcode Challenge",
+      "count": 22,
+      "url": "https://dev.to/ertugrulmutlu/series/33026"
+    }
+  ]
+}

@@ -1,34 +1,8 @@
-document.addEventListener("DOMContentLoaded", function () {
-  const toggle = document.querySelector(".nav-toggle");
-  const navLinks = document.querySelector(".nav-links");
-  const year = document.getElementById("year");
+(() => {const root=document.documentElement;const button=document.getElementById('theme');if(!button)return;let saved;try{saved=localStorage.getItem('em-preview-theme')}catch{};function apply(theme){root.dataset.theme=theme;button.textContent=theme==='dark'?'Light mode':'Dark mode';button.setAttribute('aria-label',`Switch to ${theme==='dark'?'light':'dark'} theme`)};apply(saved==='dark'||saved==='light'?saved:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');button.addEventListener('click',()=>{const t=root.dataset.theme==='dark'?'light':'dark';apply(t);try{localStorage.setItem('em-preview-theme',t)}catch{}})})();
 
-  if (year) {
-    year.textContent = new Date().getFullYear();
-  }
+(()=>{const here=location.pathname.split('/').pop()||'index.html';document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')===here)a.setAttribute('aria-current','page')});const controls=document.querySelector('.directory-controls');if(!controls)return;controls.hidden=false;const input=document.querySelector('#project-search'),buttons=[...controls.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.directory-card')],count=document.querySelector('#project-count'),empty=document.querySelector('#no-projects');let category='All';function update(){const q=input.value.trim().toLowerCase();let n=0;cards.forEach(card=>{const show=(category==='All'||card.dataset.category===category)&&card.textContent.toLowerCase().includes(q);card.hidden=!show;if(show)n++});count.textContent=`${n} of ${cards.length} projects`;empty.hidden=n!==0}buttons.forEach(b=>b.addEventListener('click',()=>{category=b.dataset.filter;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));update()}));input.addEventListener('input',update);update()})();
 
-  if (toggle && navLinks) {
-    const closeNavigation = () => {
-      navLinks.classList.remove("open");
-      toggle.setAttribute("aria-expanded", "false");
-    };
+(()=>{const controls=document.querySelector('.writing-controls');if(!controls)return;const input=document.querySelector('#article-search'),group=document.querySelector('#article-group'),lang=document.querySelector('#article-language'),reset=document.querySelector('#article-reset'),more=document.querySelector('#article-more'),count=document.querySelector('#article-count'),empty=document.querySelector('#article-empty'),rows=[...document.querySelectorAll('.writing-row')];let project=new URLSearchParams(location.search).get('project')||'',limit=15;const update=()=>{const q=input.value.trim().toLowerCase();const found=rows.filter(r=>(!project||r.dataset.project===project)&&(!group.value||r.dataset.group===group.value)&&(!lang.value||r.dataset.language===lang.value)&&r.textContent.toLowerCase().includes(q));const visible=new Set(found.slice(0,limit));rows.forEach(r=>r.hidden=!visible.has(r));count.textContent=`Showing ${visible.size} of ${found.length} articles${project?' · project: '+project:''}`;more.hidden=found.length<=limit;empty.hidden=found.length!==0};controls.hidden=false;[input,group,lang].forEach(x=>x.addEventListener(x===input?'input':'change',()=>{limit=15;update()}));reset.addEventListener('click',()=>{project='';input.value=group.value=lang.value='';limit=15;update();});more.addEventListener('click',()=>{limit+=15;update()});update()})();
 
-    toggle.addEventListener("click", () => {
-      const isOpen = navLinks.classList.toggle("open");
-      toggle.setAttribute("aria-expanded", String(isOpen));
-    });
-
-    navLinks.addEventListener("click", (event) => {
-      if (event.target.closest("a")) {
-        closeNavigation();
-      }
-    });
-
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") {
-        closeNavigation();
-        toggle.focus();
-      }
-    });
-  }
-});
+/* WP07.7 active mobile link */
+(()=>{const n=document.getElementById('site-navigation');const a=n?.querySelector('[aria-current="page"]');if(n&&a&&matchMedia('(max-width:560px)').matches){const r=a.getBoundingClientRect(),p=n.getBoundingClientRect();if(r.right>p.right)n.scrollLeft+=r.right-p.right+4;else if(r.left<p.left)n.scrollLeft-=p.left-r.left+4}})();

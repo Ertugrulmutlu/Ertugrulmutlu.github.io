@@ -1,0 +1,38 @@
+{
+  "projects.html": {
+    "default": "work.html",
+    "anchors": {
+      "top": "work.html#main",
+      "selected-work": "work.html#projects",
+      "public-products": "work.html#applications",
+      "ai-systems": "work.html#project-promptledger",
+      "experiments-tools": "work.html#project-sound-classifier",
+      "archive": "work.html#project-regression",
+      "site-navigation": "work.html#site-navigation",
+      "year": "work.html#year"
+    }
+  },
+  "blog.html": {
+    "default": "writing.html",
+    "anchors": {
+      "top": "writing.html#main",
+      "start-here": "writing.html#series",
+      "featured-writing": "writing.html#archive",
+      "product-build-logs": "writing.html#archive",
+      "project-series": "writing.html#series",
+      "archive-series": "writing.html#series",
+      "reading-paths": "writing.html#series",
+      "archive": "writing.html#archive",
+      "devto": "writing.html#archive",
+      "site-navigation": "writing.html#site-navigation",
+      "year": "writing.html#year"
+    }
+  },
+  "misc.html": {
+    "default": "work.html#applications",
+    "anchors": {
+      "site-navigation": "work.html#site-navigation",
+      "year": "work.html#year"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "snapshot": "2026-12-17",
+  "packages": [
+    {
+      "name": "promptledger",
+      "description": "Core prompt lifecycle management",
+      "url": "https://pypi.org/project/promptledger/"
+    },
+    {
+      "name": "promptledger-openai-compatible",
+      "description": "OpenAI-compatible text evaluation provider",
+      "url": "https://pypi.org/project/promptledger-openai-compatible/"
+    },
+    {
+      "name": "promptledger-huggingface",
+      "description": "Hugging Face provider",
+      "url": "https://pypi.org/project/promptledger-huggingface/"
+    },
+    {
+      "name": "promptledger-mlflow",
+      "description": "MLflow provider",
+      "url": "https://pypi.org/project/promptledger-mlflow/"
+    },
+    {
+      "name": "promptledger-promptfoo",
+      "description": "Promptfoo provider",
+      "url": "https://pypi.org/project/promptledger-promptfoo/"
+    },
+    {
+      "name": "promptledger-ollama",
+      "description": "Ollama provider",
+      "url": "https://pypi.org/project/promptledger-ollama/"
+    }
+  ]
+}
